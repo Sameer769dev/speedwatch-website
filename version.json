@@ -1,0 +1,12 @@
+{
+  "latestVersionCode": 84,
+  "latestVersionName": "1.23.0",
+  "minRequiredVersionCode": 70,
+  "headline": "Faster Speed Engine & Live Meter",
+  "enableStoreFallbackPrompt": true,
+  "releaseNotes": [
+    "Standards-grade multi-stream Speed test & loaded latency",
+    "Refined Status Bar Live Speed Meter & Ping stability",
+    "Smoother Trace route, Benchmark & System info diagnostics"
+  ]
+}
