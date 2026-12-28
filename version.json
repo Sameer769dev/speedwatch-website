@@ -1,12 +1,13 @@
 {
-  "latestVersionCode": 84,
-  "latestVersionName": "1.23.0",
+  "latestVersionCode": 85,
+  "latestVersionName": "1.24.0",
   "minRequiredVersionCode": 70,
-  "headline": "Faster Speed Engine & Live Meter",
+  "headline": "All-New OLED UI & Accurate 5-Tool Engine",
   "enableStoreFallbackPrompt": true,
   "releaseNotes": [
-    "Standards-grade multi-stream Speed test & loaded latency",
-    "Refined Status Bar Live Speed Meter & Ping stability",
-    "Smoother Trace route, Benchmark & System info diagnostics"
+    "All-new pure-black OLED UI with 5 focused internet tools",
+    "Upgraded standards-grade Speed test & loaded latency engine",
+    "Unique GPU blur transitions, clearer live meter & dynamic updates",
+    "Android 14–16 foreground service & narrow-screen UI fixes"
   ]
 }
